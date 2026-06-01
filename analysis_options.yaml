@@ -1,1 +1,10 @@
 include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # We want to use the `prefer_const_constructors` rule, but it causes a lot of false positives in our codebase.
+    - prefer_const_constructors          # Te sugiere poner 'const' en widgets
+    - prefer_const_declarations          # Te sugiere 'const' en variables que no cambian
+    - always_declare_return_types        # Te ayuda a no olvidar el tipo de retorno
+    - annotate_overrides                 # Marca claramente cuando sobrescribes un método
+    - prefer_final_fields                # Sugiere usar 'final' en propiedades de clase
