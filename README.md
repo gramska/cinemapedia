@@ -11,11 +11,12 @@ Proyecto para simular la aplicación **TikTok**, utilizando videos locales como 
 
 ```yaml
 assets:
-  - assets/imagenes/
+  - .env
 ```
 
 #### Instalaron los siguientes paquetes.
   - go_router --> administrador de rutas
+  - flutter_dotenv --> carga variables de entorno .env
 
 
 ### Pasos adicionales para configurar el entorno
