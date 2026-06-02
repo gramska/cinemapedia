@@ -17,6 +17,8 @@ assets:
 #### Instalaron los siguientes paquetes.
   - go_router --> administrador de rutas
   - flutter_dotenv --> carga variables de entorno .env
+  - dio --> manejo de peticiones Http
+  - flutter_riverpod --> gestor de estado
 
 
 ### Pasos adicionales para configurar el entorno
