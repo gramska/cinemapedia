@@ -1,12 +1,12 @@
 import 'package:cinemapedia/domain/entities/actor.dart';
-import 'package:cinemapedia/domain/repositories/actors_repositorie.dart';
+import 'package:cinemapedia/domain/repositories/actors_repository.dart';
 import 'package:cinemapedia/infrastructure/datasources/actor_moviedb_datasource_impl.dart';
 
-class ActorMoviedbRepositoryImpl implements ActorsRepositorie{
+class ActorRepositoryImpl implements ActorsRepository {
 
   final ActorMoviedbDatasourceImpl actorMoviedbDatasourceImpl;
 
-  ActorMoviedbRepositoryImpl({required this.actorMoviedbDatasourceImpl});
+  ActorRepositoryImpl({required this.actorMoviedbDatasourceImpl});
 
   @override
   Future<List<Actor>> getActorsByMovie(String movideId) {

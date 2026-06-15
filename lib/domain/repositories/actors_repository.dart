@@ -1,6 +1,6 @@
 import 'package:cinemapedia/domain/entities/actor.dart';
 
-abstract class ActorsRepositorie {
+abstract class ActorsRepository {
 
   Future<List<Actor>> getActorsByMovie(String movideId);
 }
