@@ -62,7 +62,7 @@ class _MovieHorizontalListviewState extends State<MovieHorizontalListview> {
               scrollDirection: Axis.horizontal, //* configura el scroll horizontal
               physics: const BouncingScrollPhysics(), //* Configura el efecto de IOS en Android
               itemBuilder: (context, index) {
-                return _Slide(movie: widget.movies[index],);
+                return FadeInRight(child: _Slide(movie: widget.movies[index],));
               },
             )
           )

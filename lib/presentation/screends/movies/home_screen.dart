@@ -48,11 +48,17 @@ class _HomeiewState extends ConsumerState<_Homeiew> {
   @override
   Widget build(BuildContext context) {
 
+    final initialLoading = ref.watch(initialLoadingProvider);
+
+    if(initialLoading) return const FullScreenLoader();
+
     final slideShowMovies = ref.watch(moviesSlideshowProvider);
     final nowPlayingMovies = ref.watch(nowPlayingMoviesProvider);
     final popularMovies = ref.watch(pupularMoviesProvider);
     final upComingMovies = ref.watch(upcomingMoviesProvider);
     final topRateMovies = ref.watch(topRateMoviesProvider);
+
+    //! se puede usar [visibility] para ocultar widgets mientas esta cargando
 
     return CustomScrollView(
       slivers: [
