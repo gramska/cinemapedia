@@ -61,7 +61,7 @@ class MovieDetails {
     factory MovieDetails.fromJson(Map<String, dynamic> json) => MovieDetails(
         adult: json["adult"],
         backdropPath: json["backdrop_path"] ?? '',
-        belongsToCollection: BelongsToCollection.fromJson(json["belongs_to_collection"]),
+        belongsToCollection: BelongsToCollection.fromJson(json["belongs_to_collection"]??{}),
         budget: json["budget"],
         genres: List<Genre>.from(json["genres"].map((x) => Genre.fromJson(x))),
         homepage: json["homepage"],
@@ -132,11 +132,11 @@ class BelongsToCollection {
         required this.backdropPath,
     });
 
-    factory BelongsToCollection.fromJson(Map<String, dynamic> json) => BelongsToCollection(
-        id: json["id"],
-        name: json["name"],
-        posterPath: json["poster_path"],
-        backdropPath: json["backdrop_path"],
+    factory BelongsToCollection. fromJson(Map<String, dynamic> json) => BelongsToCollection(
+        id: json["id"]??0,
+        name: json["name"]??'',
+        posterPath: json["poster_path"]??'',
+        backdropPath: json["backdrop_path"]??'',
     );
 
     Map<String, dynamic> toJson() => {
@@ -182,7 +182,7 @@ class ProductionCompany {
 
     factory ProductionCompany.fromJson(Map<String, dynamic> json) => ProductionCompany(
         id: json["id"],
-        logoPath: json["logo_path"],
+        logoPath: json["logo_path"]??'',
         name: json["name"],
         originCountry: json["origin_country"],
     );
