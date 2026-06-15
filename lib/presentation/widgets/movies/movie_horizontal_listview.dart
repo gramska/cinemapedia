@@ -2,6 +2,7 @@ import 'package:animate_do/animate_do.dart';
 import 'package:cinemapedia/config/helpers/human_formats.dart';
 import 'package:cinemapedia/domain/entities/movie.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class MovieHorizontalListview extends StatefulWidget {
 
@@ -106,9 +107,12 @@ class _Slide extends StatelessWidget {
                       child: Center(child: CircularProgressIndicator(strokeAlign: 2)),
                     );
                   }
-                  return FadeIn(
-                    delay: const Duration(milliseconds: 500),
-                    child: child
+                  return GestureDetector(
+                    onTap: () => context.push('/movie/${movie.id}'),
+                    child: FadeIn(
+                      delay: const Duration(milliseconds: 500),
+                      child: child
+                    )
                   );
                 },
               ),
