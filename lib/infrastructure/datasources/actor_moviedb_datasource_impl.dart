@@ -19,7 +19,6 @@ class ActorMoviedbDatasourceImpl implements ActorsDatasource {
   Future<List<Actor>> getActorsByMovie(String movideId) async {
 
     final response = await dio.get('/movie/$movideId/credits');
-
     final castResponse = CreditsReponse.fromJson(response.data);
 
     List<Actor> actors = castResponse.cast.map(
