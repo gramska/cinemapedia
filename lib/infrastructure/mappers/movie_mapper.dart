@@ -16,7 +16,8 @@ class MovieMapper {
     popularity: moviedb.popularity,
     posterPath: moviedb.posterPath != ''
       ? 'https://image.tmdb.org/t/p/w500${moviedb.posterPath}'
-      : 'no-poster',
+      // : 'no-poster',
+      :'https://payload.cargocollective.com/1/23/758880/13104445/NO-MOVIE-POSTERS-02-03-003_1000.jpg',
     releaseDate: moviedb.releaseDate,
     title: moviedb.title,
     video: moviedb.video,
