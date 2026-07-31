@@ -1,6 +1,7 @@
 
 import 'package:cinemapedia/presentation/screends/screens.dart';
 import 'package:go_router/go_router.dart';
+import 'package:cinemapedia/presentation/views/views.dart';
 
 final appRouter = GoRouter(
   initialLocation: '/',
@@ -8,7 +9,7 @@ final appRouter = GoRouter(
     GoRoute(
       path: '/',
       name: HomeScreen.name,
-      builder: (context, state) => const HomeScreen(),
+      builder: (context, state) => const HomeScreen(childView: HomeView()),
       routes: [       //* Ruta hija ya que estan realcionadas las pantallas
         GoRoute(
           path: '/movie/:id', //* se quita el "/" inicial, ya que lo provee el padre
