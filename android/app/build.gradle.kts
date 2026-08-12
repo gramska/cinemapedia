@@ -42,3 +42,14 @@ android {
 flutter {
     source = "../.."
 }
+
+dependencies {
+    // Kotlin standard library and reflect (explicit versions to satisfy IDE resolution)
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.2.20")
+    implementation("org.jetbrains.kotlin:kotlin-reflect:2.2.20")
+
+    // Testing libraries
+    testImplementation("org.jetbrains.kotlin:kotlin-test:2.2.20")
+    testImplementation("org.mockito:mockito-core:5.8.0")
+    testImplementation("io.mockk:mockk:1.13.16")
+}
